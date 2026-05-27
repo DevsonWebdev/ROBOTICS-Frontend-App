@@ -1,0 +1,72 @@
+{
+  "partners": [
+    {
+      "id": "prt_001",
+      "name": "MedCore Systems",
+      "type": "Healthcare Technology",
+      "since": 2017,
+      "description": "Our longest-standing partner. Joint development of Hera and ongoing clinical research into humanoid-assisted care. MedCore's hospital network has been instrumental in shaping how our healthcare humanoids behave in real clinical environments."
+    },
+    {
+      "id": "prt_002",
+      "name": "European Space Agency (ESA)",
+      "type": "Space & Exploration Research",
+      "since": 2024,
+      "description": "Active partnership for humanoid deployment in planetary analog environments. Two Orion units completed a 30-day Mars-analog mission at ESA's Netherlands facility. Formal discussions are underway for future extraterrestrial applications."
+    },
+    {
+      "id": "prt_003",
+      "name": "Vertex Capital",
+      "type": "Investment & Strategic",
+      "since": 2013,
+      "description": "Lead investor since Series A and the firm that backed us when we committed to humanoids. More than a financial partner — Vertex has been a strategic sounding board through every major product decision."
+    },
+    {
+      "id": "prt_004",
+      "name": "UN Development Programme",
+      "type": "International Development",
+      "since": 2021,
+      "description": "Joint initiative to deploy affordable humanoid systems in healthcare and agriculture across 20 developing nations. Also a key partner in the RobX Edu programme for humanoid robotics education."
+    },
+    {
+      "id": "prt_005",
+      "name": "NordAuto Manufacturing",
+      "type": "Industrial / Anchor Customer",
+      "since": 2022,
+      "description": "Our flagship industrial humanoid deployment. 12 Atlas-2 units operating in a Gothenburg automotive plant with zero redesign of the existing facility. NordAuto's data and feedback has directly shaped Atlas-3."
+    },
+    {
+      "id": "prt_006",
+      "name": "ROS2 / Open Robotics Foundation",
+      "type": "Open Source Technology",
+      "since": 2023,
+      "description": "RobX is a contributing member of the Open Robotics Foundation. Our Sage humanoid is fully ROS2-native and we have committed to open-sourcing select RobMind modules for the research community."
+    }
+  ],
+
+  "careers": {
+    "headline": "Build Humanoid Robots With Us",
+    "body": "If you've ever wanted to work on a problem that genuinely matters — where the hardware is real, the stakes are real, and the impact is real — RobX is the place. We're a team of engineers, AI researchers, designers, and operators who believe humanoid robots are going to change what work looks like for millions of people. We're looking for people who want to be part of that. We don't care much about pedigree. We care a lot about curiosity, honesty, and the ability to ship.",
+    "open_roles": [
+      "Humanoid Locomotion Engineer",
+      "RobMind AI Researcher",
+      "Tactile Sensor Systems Engineer",
+      "Humanoid Field Deployment Engineer",
+      "Human-Robot Interaction Designer",
+      "Embedded Systems Engineer (Humanoid Platforms)",
+      "Clinical Robotics Specialist (Hera Division)",
+      "Robotics Software Engineer — ROS2"
+    ],
+    "perks": [
+      "Flexible remote and hybrid work options",
+      "Annual humanoid robotics learning & conference budget",
+      "Full health, dental, and vision coverage",
+      "Paid parental leave — 20 weeks, all parents",
+      "Annual company off-site (previous locations: Lisbon, Tokyo, Nairobi)",
+      "Employee equity programme",
+      "Access to our full humanoid lab for personal research projects",
+      "Relocation support for international hires"
+    ],
+    "open_roles_url": "www.robx.io/careers"
+  }
+}

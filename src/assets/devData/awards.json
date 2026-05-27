@@ -1,0 +1,46 @@
+{
+  "awards": [
+    {
+      "id": "awd_001",
+      "title": "Most Innovative Company in Robotics",
+      "organization": "Fast Company",
+      "year": 2023,
+      "context": "Recognized specifically for the Atlas-3 humanoid platform and RobMind 3.0 AI."
+    },
+    {
+      "id": "awd_002",
+      "title": "Tech Pioneer — Humanoid Systems Category",
+      "organization": "World Economic Forum",
+      "year": 2022,
+      "context": "One of 12 companies globally selected as WEF Technology Pioneers for breakthrough impact."
+    },
+    {
+      "id": "awd_003",
+      "title": "Best Workplace in Engineering",
+      "organization": "Glassdoor",
+      "year": 2024,
+      "context": "Rated by our own employees — the award we're most proud of."
+    },
+    {
+      "id": "awd_004",
+      "title": "Edison Award — Gold, Robotics & Intelligent Systems",
+      "organization": "Edison Awards",
+      "year": 2021,
+      "context": "Awarded for the Hera healthcare humanoid and its clinical trial outcomes."
+    },
+    {
+      "id": "awd_005",
+      "title": "R&D 100 Award — Humanoid AI Systems",
+      "organization": "R&D World Magazine",
+      "year": 2023,
+      "context": "Recognized for RobMind 3.0 and its learning-from-demonstration capability."
+    },
+    {
+      "id": "awd_006",
+      "title": "Global Health Innovation Award",
+      "organization": "World Health Summit",
+      "year": 2023,
+      "context": "Awarded for Hera's impact on nursing staff shortages and elderly patient care outcomes."
+    }
+  ]
+}

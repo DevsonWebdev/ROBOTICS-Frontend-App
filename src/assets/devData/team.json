@@ -1,0 +1,112 @@
+{
+  "teamMembers": {
+    "headline": "The People Building the Future of Humanoid Robotics",
+    "subheadline": "Behind every robot is a team of people who refused to give up on the hard problem. Here's some of ours.",
+    "members": [
+      {
+        "id": "tm_001",
+        "name": "Marcus Ellison",
+        "role": "Co-Founder & CEO",
+        "imageSrc": "team/team-member-1.jpg",
+        "bio": "Marcus spent 7 years designing locomotion systems at Boston Dynamics before co-founding RobX. He's the kind of CEO who shows up on the factory floor at 6am the day before a product launch — not to micromanage, but because he genuinely can't stay away. He believes humanoid robots are the most important technology of this century and has bet his career on it. Outside work, he coaches youth robotics and is legendarily bad at cooking.",
+        "specialization": "Humanoid locomotion, mechanical systems, company strategy",
+        "education": "B.Sc. Mechanical Engineering, MIT",
+        "joined": 2009,
+        "location": "San Francisco, CA",
+        "linkedin": "linkedin.com/in/marcus-ellison",
+        "humanoidContribution": "Principal architect of the Atlas locomotion platform and lead designer of the Atlas-1 and Atlas-2 mechanical systems."
+      },
+      {
+        "id": "tm_002",
+        "name": "Dr. Priya Nair",
+        "role": "Co-Founder & Chief Technology Officer",
+        "imageSrc": "/team/team-member-2.jpg",
+        "bio": "Priya holds a PhD in Robotics and AI from Stanford and has published over 30 peer-reviewed papers on machine learning and robotic perception. She is the principal architect of RobMind — the AI brain that powers every RobX humanoid. She leads a research team of 60 people and still finds time to mentor young women in STEM across South Asia. She is the reason our robots don't just move — they think.",
+        "specialization": "AI, machine learning, robotic perception, humanoid cognition",
+        "education": "PhD Robotics & AI, Stanford University",
+        "joined": 2009,
+        "location": "San Francisco, CA",
+        "linkedin": "linkedin.com/in/dr-priya-nair",
+        "humanoidContribution": "Creator of RobMind AI platform (v1 through v3.0). Led AI integration across all humanoid product lines."
+      },
+      {
+        "id": "tm_003",
+        "name": "James Okafor",
+        "role": "Chief Operating Officer",
+        "imageSrc": "/team/team-member-3.jpg",
+        "bio": "James joined RobX in 2019 to lead global operations and has since opened offices on three continents. Before RobX, he spent 15 years scaling logistics infrastructure across Africa and Southeast Asia. He is the person who turns ambitious plans into things that actually happen — on time and under budget. He is also, by unanimous agreement, the funniest person at the company.",
+        "specialization": "Global operations, supply chain, humanoid deployment at scale",
+        "education": "MBA, London Business School",
+        "joined": 2019,
+        "location": "London, UK",
+        "linkedin": "linkedin.com/in/james-okafor",
+        "humanoidContribution": "Built the global deployment infrastructure that has put RobX humanoids into 22 countries. Oversaw the logistics of every Atlas-2 and Atlas-3 rollout."
+      },
+      {
+        "id": "tm_004",
+        "name": "Yuki Tanaka",
+        "role": "Lead Humanoid Systems Engineer",
+        "imageSrc": "/team/team-member-4.jpg",
+        "bio": "Yuki is the engineering mind behind the Atlas series. She joined straight out of Tokyo University and has since filed 11 patents in robotic actuation and sensor fusion. If something about how our humanoids move, sense, or respond feels right, there's a good chance Yuki had a hand in it. Her desk is covered in half-disassembled prototypes and she considers this a point of pride.",
+        "specialization": "Humanoid mechanical design, actuator systems, sensor fusion",
+        "education": "M.Eng. Robotics, University of Tokyo",
+        "joined": 2013,
+        "location": "San Francisco, CA",
+        "linkedin": "linkedin.com/in/yuki-tanaka-robx",
+        "humanoidContribution": "Lead engineer on Atlas-1 through Atlas-3. Designed the proprietary Series Elastic Actuator used across all RobX humanoid joints."
+      },
+      {
+        "id": "tm_005",
+        "name": "Daniel Ferreira",
+        "role": "Head of Humanoid UX & Industrial Design",
+        "imageSrc": "/team/team-member-5.jpg",
+        "bio": "Daniel's job is to make sure that interacting with a RobX humanoid feels natural, not uncanny. He leads a team of 12 designers responsible for the physical form, movement aesthetics, and operator interface of every humanoid we ship. Before RobX, he worked at Dyson and Apple. He believes that how a robot looks and moves is inseparable from how safe and trustworthy it feels.",
+        "specialization": "Humanoid form design, human-robot interaction, operator interface UX",
+        "education": "BA Industrial Design, Politecnico di Milano",
+        "joined": 2016,
+        "location": "San Francisco, CA",
+        "linkedin": "linkedin.com/in/daniel-ferreira-design",
+        "humanoidContribution": "Responsible for the physical design language of the Atlas-3, Hera, and Sage humanoids. Designed the RobX operator dashboard used across all deployments."
+      },
+      {
+        "id": "tm_006",
+        "name": "Dr. Amara Diallo",
+        "role": "Director of Global Impact & Humanoid Access",
+        "imageSrc": "/team/team-member-6.jpg",
+        "bio": "Amara joined RobX to make sure that the benefits of humanoid robotics reach the communities that need them most — not just the ones that can afford them most. She leads partnerships with NGOs, development banks, and governments to subsidize humanoid deployments in healthcare, agriculture, and education. She previously worked with the UNDP and the African Development Bank. She is the most important person at RobX that most people have never heard of.",
+        "specialization": "Humanitarian deployment, international development, equity in robotics access",
+        "education": "MSc International Development, Sciences Po Paris",
+        "joined": 2020,
+        "location": "Nairobi, Kenya",
+        "linkedin": "linkedin.com/in/amara-diallo-robx",
+        "humanoidContribution": "Led the initiative to deploy Hera units in under-resourced hospitals across East Africa. Architected the RobX Edu programme targeting humanoid robotics education in 15 developing countries."
+      },
+      {
+        "id": "tm_007",
+        "name": "Sofia Reyes",
+        "role": "Humanoid AI Research Lead",
+        "imageSrc": "/team/team-member-7.jpg",
+        "bio": "Sofia leads the team responsible for RobMind — the adaptive AI engine that lets our humanoids learn, adapt, and respond intelligently to the real world. Her background spans computer vision, deep reinforcement learning, and neuromorphic computing. She came to RobX after a postdoc at Carnegie Mellon. She once described her job as 'teaching machines to be less stupid, one training run at a time.' We think she undersells it.",
+        "specialization": "Humanoid AI, reinforcement learning, multi-modal perception, learning from demonstration",
+        "education": "PhD Computer Science (AI), Carnegie Mellon University",
+        "joined": 2021,
+        "location": "San Francisco, CA",
+        "linkedin": "linkedin.com/in/sofia-reyes-ai",
+        "humanoidContribution": "Led development of RobMind 3.0, including the learning-from-demonstration capability that allows Atlas-3 and Sage to learn new tasks without explicit programming."
+      },
+      {
+        "id": "tm_008",
+        "name": "Tom Brennan",
+        "role": "Head of Humanoid Deployment & Customer Success",
+        "imageSrc": "/team/team-member-8.jpg",
+        "bio": "Tom manages the team responsible for making sure that every RobX humanoid actually works once it leaves our facility and enters a real customer environment. He's been a field engineer, a project manager, and now leads a global team of 35 deployment specialists. He's personally overseen humanoid commissioning in automotive plants, hospitals, and a shipping port in Lisbon. If the robot is performing well in the field, Tom's team made it happen.",
+        "specialization": "Field deployment, humanoid commissioning, customer operations",
+        "education": "B.Eng. Electrical Engineering, University College Dublin",
+        "joined": 2017,
+        "location": "Chicago, IL",
+        "linkedin": "linkedin.com/in/tom-brennan-robx",
+        "humanoidContribution": "Designed and scaled the RobX Deployment Playbook used to commission every Atlas and Hera installation globally. Led the Atlas-2 deployment at NordAuto that achieved zero workplace injuries in its first year."
+      }
+    ]
+  }
+}

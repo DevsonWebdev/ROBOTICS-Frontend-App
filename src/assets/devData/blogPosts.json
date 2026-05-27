@@ -1,0 +1,172 @@
+[
+  {
+    "id": "24ecad60-4c9f-4954-a9e2-2606b84f8e4e",
+    "title": "How Humanoid Robots Are Changing Modern Healthcare",
+    "slug": "humanoid-robots-healthcare",
+    "category": "Healthcare Robotics",
+    "excerpt": "Humanoid robots are supporting doctors, assisting elderly patients, and improving healthcare efficiency across hospitals worldwide.",
+    "content": "Humanoid robots are becoming increasingly important in healthcare environments. They assist with patient monitoring, medicine delivery, elderly care, rehabilitation support, and even surgical assistance. Their ability to interact naturally with humans allows hospitals to improve efficiency while reducing workload pressure on healthcare professionals.",
+    "featuredImage": "/posts/post-1.jpg",
+    "publishedAt": "2026-05-08",
+    "readTime": "5 min read",
+    "tags": ["robots", "healthcare", "AI", "humanoid robots"],
+    "author": {
+      "name": "Dr. Ethan Walker",
+      "role": "AI Robotics Researcher",
+      "avatar": "https://randomuser.me/api/portraits/men/32.jpg"
+    }
+  },
+  {
+    "id": "2c1395f5-3e6d-4d0e-be66-a7a4eca19332",
+    "title": "The Rise of AI-Powered Service Robots",
+    "slug": "ai-service-robots",
+    "category": "Artificial Intelligence",
+    "excerpt": "AI-powered service robots are transforming customer service in hotels, airports, restaurants, and shopping centers.",
+    "content": "Modern service robots use artificial intelligence, computer vision, and machine learning to interact with people and perform daily tasks. Businesses are deploying robots for customer support, cleaning, delivery services, and information assistance.",
+    "featuredImage": "/posts/post-2.jpg",
+    "publishedAt": "2026-05-07",
+    "readTime": "4 min read",
+    "tags": ["AI", "service robots", "automation"],
+    "author": {
+      "name": "Sophia Carter",
+      "role": "Technology Journalist",
+      "avatar": "https://randomuser.me/api/portraits/women/44.jpg"
+    }
+  },
+  {
+    "id": "6d6b8463-1816-4c93-b97c-6577ddf17292",
+    "title": "Robots in Agriculture: The Future of Smart Farming",
+    "slug": "robots-smart-farming",
+    "category": "Agricultural Robotics",
+    "excerpt": "Agricultural robots are helping farmers improve productivity through automated planting, harvesting, and monitoring.",
+    "content": "Smart farming technologies are introducing autonomous robots capable of monitoring crops, detecting diseases, watering plants, and harvesting produce. These innovations reduce labor costs and increase farming precision.",
+    "featuredImage": "/posts/post-3.jpg",
+    "publishedAt": "2026-05-06",
+    "readTime": "6 min read",
+    "tags": ["agriculture", "robots", "smart farming"],
+    "author": {
+      "name": "Michael Reed",
+      "role": "Agricultural Technology Expert",
+      "avatar": "https://randomuser.me/api/portraits/men/51.jpg"
+    }
+  },
+  {
+    "id": "1f75293f-8d99-4ab5-ac19-5ffeb90d1111",
+    "title": "Can Humanoid Robots Replace Human Workers?",
+    "slug": "humanoid-robots-workforce",
+    "category": "Future Technology",
+    "excerpt": "As humanoid robots become more advanced, industries are debating their role in the future workforce.",
+    "content": "Humanoid robots are capable of performing repetitive and dangerous tasks in industries such as manufacturing, logistics, and security. While robots improve efficiency, experts argue that humans will still play essential creative and leadership roles.",
+    "featuredImage": "/posts/post-4.jpg",
+    "publishedAt": "2026-05-05",
+    "readTime": "7 min read",
+    "tags": ["humanoid robots", "future jobs", "technology"],
+    "author": {
+      "name": "Olivia Bennett",
+      "role": "Robotics Industry Analyst",
+      "avatar": "https://randomuser.me/api/portraits/women/68.jpg"
+    }
+  },
+  {
+    "id": "72c793de-4e71-4622-a5b6-4205427e955e",
+    "title": "Top Humanoid Robots in the World Today",
+    "slug": "top-humanoid-robots",
+    "category": "Robot Innovations",
+    "excerpt": "Several advanced humanoid robots are leading innovation with realistic movement, speech, and artificial intelligence.",
+    "content": "Humanoid robots are evolving rapidly with improved mobility, speech recognition, and emotional interaction. Companies worldwide are building robots designed for healthcare, education, customer service, and research applications.",
+    "featuredImage": "/posts/post-5.jpg",
+    "publishedAt": "2026-05-04",
+    "readTime": "5 min read",
+    "tags": ["humanoid robots", "innovation", "AI robotics"],
+    "author": {
+      "name": "Daniel Foster",
+      "role": "Robotics Engineer",
+      "avatar": "https://randomuser.me/api/portraits/men/75.jpg"
+    }
+  },
+  {
+    "id": "05d7fbab-6d2e-4dcd-9647-1655ea9bc65b",
+    "title": "Inside the Joints: How Humanoid Robot Actuators Actually Work",
+    "slug": "humanoid-robot-actuators-explained",
+    "category": "Engineering & Hardware",
+    "excerpt": "The actuator is the muscle of every humanoid robot. Here's a plain-language breakdown of the technology that makes humanoid movement possible.",
+    "content": "Actuators are the motors and mechanical systems that drive every joint in a humanoid robot \u2014 the shoulders, elbows, knees, wrists, and fingers. Unlike traditional motors, modern humanoid actuators are designed to be both powerful and compliant, meaning they can exert significant force while also yielding safely when they encounter unexpected resistance. Series elastic actuators, in particular, include a spring element between the motor and the output joint that gives the robot a natural, measurable give \u2014 making it safer around humans and more capable of delicate manipulation tasks. Advances in actuator design are one of the primary drivers of improved humanoid performance, and one of the most active areas of hardware research in the field.",
+    "featuredImage": "/posts/post-6.jpg",
+    "publishedAt": "2026-05-03",
+    "readTime": "6 min read",
+    "tags": ["engineering", "actuators", "hardware", "humanoid robots"],
+    "author": {
+      "name": "Yuki Tanaka",
+      "role": "Lead Humanoid Systems Engineer",
+      "avatar": "https://randomuser.me/api/portraits/women/23.jpg"
+    }
+  },
+  {
+    "id": "b10a17bb-e41b-405a-87c0-14a8b37ee6f7",
+    "title": "Humanoid Robots in Disaster Response: Saving Lives in Extreme Conditions",
+    "slug": "humanoid-robots-disaster-response",
+    "category": "Emergency & Safety",
+    "excerpt": "When environments become too dangerous for human responders, humanoid robots are increasingly being called in to search, assess, and act.",
+    "content": "Earthquake rubble, collapsed mine shafts, nuclear facilities following an incident \u2014 these are environments where sending a human being puts another life at risk. Humanoid robots designed for extreme conditions can navigate the same spaces a human rescue worker would, without the same vulnerability. Equipped with thermal cameras, chemical sensors, and autonomous navigation systems, field humanoids can locate survivors, assess structural stability, and relay critical information to emergency teams at a safe distance. Several deployments in the past five years have demonstrated that humanoid robots are not just viable in disaster response \u2014 they are becoming essential.",
+    "featuredImage": "/posts/post-7.jpg",
+    "publishedAt": "2026-05-02",
+    "readTime": "6 min read",
+    "tags": ["disaster response", "safety", "humanoid robots", "emergency"],
+    "author": {
+      "name": "James Okafor",
+      "role": "Chief Operating Officer",
+      "avatar": "https://randomuser.me/api/portraits/men/36.jpg"
+    }
+  },
+  {
+    "id": "db0b9dd2-778d-4bb8-a023-9877f82c4c4c",
+    "title": "Teaching Robots by Showing Them: The Promise of Learning from Demonstration",
+    "slug": "robots-learning-from-demonstration",
+    "category": "Artificial Intelligence",
+    "excerpt": "What if you could teach a robot a new task the same way you'd show a new colleague \u2014 just by doing it in front of them?",
+    "content": "Learning from demonstration, or LfD, is one of the most exciting developments in humanoid robotics AI. Rather than writing explicit code to program every movement and decision, engineers and even non-technical operators can simply perform a task while the robot observes and records. The robot's AI system then extracts the underlying pattern of actions, generalizes across variations, and reproduces the behavior in new contexts. This drastically reduces the time required to deploy a humanoid in a new workflow and opens the door to use cases where programming expertise is simply not available. The challenge lies in building AI that can generalize correctly \u2014 understanding what matters in a demonstrated task versus what was incidental \u2014 and that remains an active area of research.",
+    "featuredImage": "/posts/post-8.jpg",
+    "publishedAt": "2026-05-01",
+    "readTime": "7 min read",
+    "tags": ["AI", "machine learning", "LfD", "humanoid robots", "research"],
+    "author": {
+      "name": "Dr. Sofia Reyes",
+      "role": "Humanoid AI Research Lead",
+      "avatar": "https://randomuser.me/api/portraits/women/29.jpg"
+    }
+  },
+  {
+    "id": "1f958388-a977-445e-b7e3-375a0cd6708f",
+    "title": "Humanoid Robots and the Elderly: Companionship, Care, and Dignity",
+    "slug": "humanoid-robots-elderly-care",
+    "category": "Healthcare Robotics",
+    "excerpt": "For millions of elderly people living with limited social contact, humanoid robots are offering something unexpected \u2014 genuine connection.",
+    "content": "Loneliness among the elderly is one of the most underreported public health crises in the developed world. For people in long-term care facilities \u2014 particularly those without regular visitors \u2014 days can pass with minimal meaningful human interaction. Humanoid robots designed for care environments are addressing this in ways that surprised even their designers. Equipped with conversational AI, emotion recognition, and the ability to remember individual preferences and histories, care robots can hold patient conversations, play memory games, read aloud, and provide a consistent, gentle presence that reduces anxiety and improves mood. Clinical trials across several facilities have shown measurable improvements in patient wellbeing scores. The technology is not a replacement for human caregivers \u2014 but for the hours between shifts, it is becoming something real and valuable.",
+    "featuredImage": "/posts/post-9.jpg",
+    "publishedAt": "2026-04-29",
+    "readTime": "6 min read",
+    "tags": ["elderly care", "healthcare", "humanoid robots", "companionship"],
+    "author": {
+      "name": "Dr. Amara Diallo",
+      "role": "Director of Global Impact",
+      "avatar": "https://randomuser.me/api/portraits/women/55.jpg"
+    }
+  },
+  {
+    "id": "ce8377ac-089b-40e5-9651-e861abf2f7f0",
+    "title": "What Does It Actually Cost to Deploy a Humanoid Robot?",
+    "slug": "cost-of-deploying-humanoid-robot",
+    "category": "Industry Insights",
+    "excerpt": "The sticker price is just the beginning. Here's an honest breakdown of what businesses actually spend when they bring a humanoid robot into their operations.",
+    "content": "The purchase price of a humanoid robot is the most visible number in any procurement conversation, but it is rarely the most important one. Total cost of deployment includes hardware, software licensing, on-site commissioning, operator training, integration with existing systems, ongoing maintenance, and the cost of downtime during the transition period. For businesses evaluating humanoid robotics for the first time, understanding the full cost picture is essential to making a sound decision. On the other side of the ledger, the returns \u2014 reduced workplace injuries, increased throughput, extended operating hours, and lower long-term labor costs in high-turnover roles \u2014 can be substantial. The economics vary significantly by industry and use case, which is why deployment planning should always begin with a rigorous operational assessment before any hardware is selected.",
+    "featuredImage": "/posts/post-10.jpg",
+    "publishedAt": "2026-04-27",
+    "readTime": "8 min read",
+    "tags": ["cost", "ROI", "business", "humanoid robots", "deployment"],
+    "author": {
+      "name": "Marcus Ellison",
+      "role": "Co-Founder & CEO",
+      "avatar": "https://randomuser.me/api/portraits/men/41.jpg"
+    }
+  }
+]

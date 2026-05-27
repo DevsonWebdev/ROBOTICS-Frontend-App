@@ -1,0 +1,242 @@
+{
+  "company": "RobX Robotics",
+  "document": "Privacy Policy",
+  "version": "2.4.1",
+  "effectiveDate": "2025-01-01",
+  "lastUpdated": "2024-11-15",
+  "jurisdiction": [
+    "United States",
+    "European Union",
+    "Japan",
+    "Germany",
+    "France",
+    "Spain"
+  ],
+  "contact": {
+    "privacyOfficer": "Dr. Elias Fontaine",
+    "email": "privacyrobxrobotics@gmail.com",
+    "phone": "+1 617-204-0000",
+    "address": "RobX Robotics HQ, 480 Kendall St, Boston, MA 02142, USA"
+  },
+  "sections": [
+    {
+      "id": "sec_01",
+      "title": "Introduction",
+      "content": "RobX Robotics, Inc. ('RobX', 'we', 'our', or 'us') is committed to protecting the privacy and security of all individuals who interact with our humanoid robotic systems, platforms, software, and services. This Privacy Policy describes how we collect, use, store, share, and protect personal data in accordance with applicable laws including GDPR, CCPA, and Japan's APPI."
+    },
+    {
+      "id": "sec_02",
+      "title": "Data We Collect",
+      "categories": [
+        {
+          "type": "Identity Data",
+          "description": "Full name, employee ID, job title, department, nationality, and government-issued identification where required by law.",
+          "source": "Directly from the individual during onboarding or registration"
+        },
+        {
+          "type": "Contact Data",
+          "description": "Email address, phone number, physical location, and emergency contact information.",
+          "source": "Directly from the individual or HR management systems"
+        },
+        {
+          "type": "Biometric Data",
+          "description": "Facial recognition patterns, gait signatures, and gesture profiles used exclusively for robot-human interaction calibration and safety systems.",
+          "source": "Captured via robot sensors and camera arrays during authorized lab sessions"
+        },
+        {
+          "type": "Behavioral & Interaction Data",
+          "description": "Movement patterns, voice commands, interaction logs, and proximity data generated during operation of humanoid robotic systems.",
+          "source": "Automated collection by robotic systems and embedded sensors"
+        },
+        {
+          "type": "Technical & Device Data",
+          "description": "IP addresses, device identifiers, operating system version, firmware version, and system diagnostic logs.",
+          "source": "Automated collection from connected devices and robotic control platforms"
+        },
+        {
+          "type": "Professional Data",
+          "description": "Certifications, employment history, performance reviews, project assignments, and skill assessments.",
+          "source": "Employee records and internal HR systems"
+        },
+        {
+          "type": "Health & Safety Data",
+          "description": "Incident reports, physical condition assessments required for operating heavy robotic systems, and occupational health records.",
+          "source": "Occupational health providers and internal safety audits"
+        }
+      ]
+    },
+    {
+      "id": "sec_03",
+      "title": "How We Use Your Data",
+      "purposes": [
+        {
+          "purpose": "Robot-Human Interaction Calibration",
+          "legalBasis": "Legitimate Interest",
+          "description": "Biometric and behavioral data is used to personalize and optimize interactions between humanoid robots and authorized users."
+        },
+        {
+          "purpose": "Safety Monitoring & Compliance",
+          "legalBasis": "Legal Obligation",
+          "description": "Interaction and proximity data is used to enforce ISO 10218 and ISO 13482 safety standards during all robotic operations."
+        },
+        {
+          "purpose": "Employee Management",
+          "legalBasis": "Contract",
+          "description": "Identity, contact, and professional data is used to manage employment contracts, payroll, project assignments, and performance evaluations."
+        },
+        {
+          "purpose": "Product Development & Research",
+          "legalBasis": "Legitimate Interest / Consent",
+          "description": "Anonymized and aggregated behavioral data is used to improve robot locomotion, AI perception models, and HRI design."
+        },
+        {
+          "purpose": "Security & Access Control",
+          "legalBasis": "Legitimate Interest",
+          "description": "Biometric data may be used to authenticate personnel in restricted lab environments and robotic operation zones."
+        },
+        {
+          "purpose": "Regulatory Reporting",
+          "legalBasis": "Legal Obligation",
+          "description": "Certain data may be disclosed to regulatory bodies including TUV, CE certification authorities, and national safety agencies."
+        }
+      ]
+    },
+    {
+      "id": "sec_04",
+      "title": "Data Retention",
+      "retentionSchedule": [
+        {
+          "dataType": "Identity & Contact Data",
+          "retentionPeriod": "Duration of employment + 7 years"
+        },
+        {
+          "dataType": "Biometric Data",
+          "retentionPeriod": "Duration of project + 12 months, then permanently deleted"
+        },
+        {
+          "dataType": "Behavioral & Interaction Logs",
+          "retentionPeriod": "24 months from date of collection"
+        },
+        {
+          "dataType": "Health & Safety Records",
+          "retentionPeriod": "10 years as required by occupational law"
+        },
+        {
+          "dataType": "Technical & Device Logs",
+          "retentionPeriod": "12 months"
+        },
+        {
+          "dataType": "Research & Development Data (anonymized)",
+          "retentionPeriod": "Indefinite"
+        }
+      ]
+    },
+    {
+      "id": "sec_05",
+      "title": "Data Sharing & Third Parties",
+      "sharingPolicy": "RobX Robotics does not sell personal data. Data may be shared only under the following conditions:",
+      "thirdParties": [
+        {
+          "party": "Cloud Infrastructure Providers",
+          "purpose": "Secure data storage and processing",
+          "examples": ["AWS", "Google Cloud"],
+          "safeguards": "Data Processing Agreements (DPAs) in place"
+        },
+        {
+          "party": "Regulatory & Certification Bodies",
+          "purpose": "Compliance reporting and safety certification",
+          "examples": ["TUV Rheinland", "EU Notified Bodies"],
+          "safeguards": "Legal obligation; minimum necessary data only"
+        },
+        {
+          "party": "Research Institutions",
+          "purpose": "Joint R&D projects on humanoid robotics",
+          "examples": ["MIT CSAIL", "ETH Zurich Robotics Lab"],
+          "safeguards": "Anonymized data only; NDAs and research agreements in place"
+        },
+        {
+          "party": "HR & Payroll Systems",
+          "purpose": "Employee management and compensation",
+          "examples": ["Workday", "ADP"],
+          "safeguards": "Data Processing Agreements; SOC 2 certified vendors"
+        }
+      ]
+    },
+    {
+      "id": "sec_06",
+      "title": "Your Rights",
+      "rights": [
+        {
+          "right": "Right of Access",
+          "description": "You may request a copy of all personal data RobX holds about you."
+        },
+        {
+          "right": "Right to Rectification",
+          "description": "You may request correction of inaccurate or incomplete personal data."
+        },
+        {
+          "right": "Right to Erasure",
+          "description": "You may request deletion of your personal data where there is no lawful basis for continued processing."
+        },
+        {
+          "right": "Right to Restrict Processing",
+          "description": "You may request that we limit the processing of your personal data in specific circumstances."
+        },
+        {
+          "right": "Right to Data Portability",
+          "description": "You may request your personal data in a structured, machine-readable format."
+        },
+        {
+          "right": "Right to Object",
+          "description": "You may object to processing based on legitimate interests, including profiling."
+        },
+        {
+          "right": "Right to Withdraw Consent",
+          "description": "Where processing is based on consent, you may withdraw it at any time without affecting prior processing."
+        }
+      ],
+      "how_to_exercise": "Submit requests to privacy@RobXrobotics.com. We will respond within 30 days in accordance with GDPR Article 12."
+    },
+    {
+      "id": "sec_07",
+      "title": "Biometric Data Special Notice",
+      "content": "Due to the nature of humanoid robotics, RobX systems may collect biometric identifiers including facial geometry and motion signatures. This data is classified as sensitive under GDPR Article 9 and CCPA. Collection is limited to authorized personnel in controlled environments. Explicit written consent is required prior to any biometric data collection. Data is encrypted at rest (AES-256) and in transit (TLS 1.3), and is never used for commercial profiling."
+    },
+    {
+      "id": "sec_08",
+      "title": "Data Security",
+      "measures": [
+        "AES-256 encryption for all data at rest",
+        "TLS 1.3 encryption for all data in transit",
+        "Role-based access control (RBAC) across all systems",
+        "Multi-factor authentication (MFA) for all internal platforms",
+        "Annual third-party penetration testing",
+        "24/7 Security Operations Center (SOC) monitoring",
+        "ISO 27001 certified information security management"
+      ]
+    },
+    {
+      "id": "sec_09",
+      "title": "International Data Transfers",
+      "content": "RobX operates globally. Where personal data is transferred outside the EEA, we ensure adequate protections are in place including Standard Contractual Clauses (SCCs) approved by the European Commission, and adherence to Japan's APPI cross-border transfer requirements."
+    },
+    {
+      "id": "sec_10",
+      "title": "Policy Updates",
+      "content": "RobX Robotics reserves the right to update this Privacy Policy as required by law or operational changes. Material changes will be communicated via email and posted on our internal portal at least 30 days before taking effect.",
+      "notificationChannels": [
+        "Email",
+        "Internal Employee Portal",
+        "Posted at all RobX facilities"
+      ]
+    }
+  ],
+  "complianceStandards": [
+    "GDPR (EU) 2016/679",
+    "CCPA - California Consumer Privacy Act",
+    "APPI - Japan Act on Protection of Personal Information",
+    "ISO 27001 - Information Security Management",
+    "ISO 10218 - Robots and Robotic Devices Safety",
+    "ISO 13482 - Personal Care Robots Safety"
+  ]
+}

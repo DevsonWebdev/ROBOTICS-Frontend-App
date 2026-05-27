@@ -1,0 +1,535 @@
+{
+  "roboticIndustryAchievements": {
+    "title": "Our Achievements",
+    "description": "A comprehensive overview of robotic industry milestones across key sectors",
+    "categories": [
+      {
+        "id": "manufacturing",
+        "category": "Manufacturing & Industrial Automation",
+        "icon": "🏭",
+        "achievements": [
+          {
+            "id": "mfg_001",
+            "title": "Assembly Line Revolution",
+            "year": 1961,
+            "description": "Robots replaced repetitive human tasks in automotive, electronics, and consumer goods manufacturing.",
+            "impact": "High",
+            "tags": ["automation", "automotive", "productivity"]
+          },
+          {
+            "id": "mfg_002",
+            "title": "Precision Engineering",
+            "year": 1980,
+            "description": "Sub-millimeter accuracy achieved in welding, painting, and component placement.",
+            "impact": "High",
+            "tags": ["precision", "welding", "quality"]
+          },
+          {
+            "id": "mfg_003",
+            "title": "Collaborative Robots (Cobots)",
+            "year": 2012,
+            "description": "Robots designed to safely work alongside humans on shared tasks.",
+            "impact": "High",
+            "tags": ["cobots", "human-robot", "safety"]
+          },
+          {
+            "id": "mfg_004",
+            "title": "Lights-Out Manufacturing",
+            "year": 2000,
+            "description": "Fully automated factories operating 24/7 without human presence.",
+            "impact": "Medium",
+            "tags": ["automation", "efficiency", "unmanned"]
+          }
+        ]
+      },
+      {
+        "id": "healthcare",
+        "category": "Healthcare & Medicine",
+        "icon": "🏥",
+        "achievements": [
+          {
+            "id": "hlth_001",
+            "title": "Surgical Robots",
+            "year": 1999,
+            "description": "Da Vinci surgical system enabled minimally invasive procedures with greater precision and control.",
+            "impact": "High",
+            "tags": ["surgery", "da-vinci", "minimally-invasive"]
+          },
+          {
+            "id": "hlth_002",
+            "title": "Prosthetics & Exoskeletons",
+            "year": 2005,
+            "description": "Bionic limbs with neural feedback helping amputees and paralyzed patients regain mobility.",
+            "impact": "High",
+            "tags": ["prosthetics", "exoskeleton", "rehabilitation"]
+          },
+          {
+            "id": "hlth_003",
+            "title": "Pharmacy Automation",
+            "year": 1995,
+            "description": "Robotic dispensing systems dramatically reduced medication errors in hospitals.",
+            "impact": "Medium",
+            "tags": ["pharmacy", "dispensing", "error-reduction"]
+          },
+          {
+            "id": "hlth_004",
+            "title": "Rehabilitation Robots",
+            "year": 2010,
+            "description": "Robots assisting stroke and injury patients in regaining motor function through guided therapy.",
+            "impact": "High",
+            "tags": ["rehabilitation", "stroke", "motor-function"]
+          }
+        ]
+      },
+      {
+        "id": "space",
+        "category": "Space & Exploration",
+        "icon": "🚀",
+        "achievements": [
+          {
+            "id": "spc_001",
+            "title": "Mars Rovers",
+            "year": 1997,
+            "description": "A series of rovers (Sojourner, Spirit, Opportunity, Curiosity, Perseverance) explored the Martian surface.",
+            "impact": "High",
+            "tags": ["mars", "NASA", "exploration", "planetary"]
+          },
+          {
+            "id": "spc_002",
+            "title": "Space Station Robotic Arms",
+            "year": 1981,
+            "description": "Canadarm and its successors enabled construction and maintenance of the International Space Station.",
+            "impact": "High",
+            "tags": ["ISS", "Canadarm", "space-construction"]
+          },
+          {
+            "id": "spc_003",
+            "title": "Deep-Sea Exploration Robots",
+            "year": 1985,
+            "description": "ROVs mapped ocean floors, discovered new species, and explored shipwrecks like the Titanic.",
+            "impact": "Medium",
+            "tags": ["ocean", "ROV", "deep-sea", "exploration"]
+          }
+        ]
+      },
+      {
+        "id": "agriculture",
+        "category": "Agriculture",
+        "icon": "🌾",
+        "achievements": [
+          {
+            "id": "agr_001",
+            "title": "Precision Farming Robots",
+            "year": 2010,
+            "description": "Autonomous tractors, planters, and harvesters optimized crop production with minimal waste.",
+            "impact": "High",
+            "tags": ["farming", "autonomous", "precision-agriculture"]
+          },
+          {
+            "id": "agr_002",
+            "title": "Crop Monitoring Drones",
+            "year": 2015,
+            "description": "AI-powered drones detect disease, monitor crop health, and optimize yield across large fields.",
+            "impact": "Medium",
+            "tags": ["drones", "AI", "crop-monitoring"]
+          },
+          {
+            "id": "agr_003",
+            "title": "Fruit-Picking Robots",
+            "year": 2017,
+            "description": "Autonomous robots addressing seasonal labor shortages by picking fruits with computer vision.",
+            "impact": "Medium",
+            "tags": ["harvesting", "computer-vision", "labor"]
+          }
+        ]
+      },
+      {
+        "id": "consumer",
+        "category": "Consumer & Service Robots",
+        "icon": "🏠",
+        "achievements": [
+          {
+            "id": "csr_001",
+            "title": "Domestic Robots",
+            "year": 2002,
+            "description": "Robotic vacuum cleaners like the Roomba became mainstream household appliances.",
+            "impact": "Medium",
+            "tags": ["home", "Roomba", "vacuum", "consumer"]
+          },
+          {
+            "id": "csr_002",
+            "title": "Social & Personal Assistant Robots",
+            "year": 2000,
+            "description": "Robots like ASIMO and Pepper demonstrated human-like interaction and emotional recognition.",
+            "impact": "Medium",
+            "tags": ["social", "ASIMO", "Pepper", "AI"]
+          },
+          {
+            "id": "csr_003",
+            "title": "Delivery Robots",
+            "year": 2016,
+            "description": "Autonomous ground and aerial robots began trials for last-mile package delivery.",
+            "impact": "High",
+            "tags": ["delivery", "drone", "last-mile", "logistics"]
+          }
+        ]
+      },
+      {
+        "id": "logistics",
+        "category": "Logistics & Warehousing",
+        "icon": "📦",
+        "achievements": [
+          {
+            "id": "log_001",
+            "title": "Amazon Kiva Robots",
+            "year": 2012,
+            "description": "Kiva robots revolutionized warehouse order fulfillment by bringing shelves to human pickers.",
+            "impact": "High",
+            "tags": ["Amazon", "warehouse", "fulfillment", "Kiva"]
+          },
+          {
+            "id": "log_002",
+            "title": "Autonomous Guided Vehicles (AGVs)",
+            "year": 2005,
+            "description": "Self-navigating forklifts and vehicles streamlined movement of goods in distribution centers.",
+            "impact": "Medium",
+            "tags": ["AGV", "forklift", "distribution", "navigation"]
+          }
+        ]
+      },
+      {
+        "id": "defense",
+        "category": "Defense & Safety",
+        "icon": "🛡️",
+        "achievements": [
+          {
+            "id": "def_001",
+            "title": "Bomb Disposal Robots",
+            "year": 1972,
+            "description": "Remote-controlled robots saved countless lives by safely disarming explosives in conflict zones.",
+            "impact": "High",
+            "tags": ["EOD", "safety", "military", "remote-control"]
+          },
+          {
+            "id": "def_002",
+            "title": "Search & Rescue Robots",
+            "year": 2001,
+            "description": "Robots deployed in disaster zones like earthquakes and nuclear incidents to locate survivors.",
+            "impact": "High",
+            "tags": ["rescue", "disaster", "nuclear", "search"]
+          }
+        ]
+      },
+      {
+        "id": "ai_robotics",
+        "category": "AI & Cognitive Robotics",
+        "icon": "🧠",
+        "achievements": [
+          {
+            "id": "ai_001",
+            "title": "Machine Learning Integration",
+            "year": 2014,
+            "description": "Deep learning enabled robots to recognize objects, faces, and environments in real time.",
+            "impact": "High",
+            "tags": ["AI", "deep-learning", "computer-vision", "recognition"]
+          },
+          {
+            "id": "ai_002",
+            "title": "Natural Language Processing in Robots",
+            "year": 2018,
+            "description": "Robots gained the ability to understand and respond to spoken human commands conversationally.",
+            "impact": "High",
+            "tags": ["NLP", "voice", "interaction", "AI"]
+          },
+          {
+            "id": "ai_003",
+            "title": "Reinforcement Learning for Robot Control",
+            "year": 2016,
+            "description": "Robots trained themselves to walk, grasp, and navigate through trial-and-error AI simulations.",
+            "impact": "High",
+            "tags": ["reinforcement-learning", "locomotion", "grasping", "AI"]
+          },
+          {
+            "id": "ai_004",
+            "title": "Autonomous Decision Making",
+            "year": 2020,
+            "description": "Robots capable of making complex decisions in unstructured and dynamic environments without human input.",
+            "impact": "High",
+            "tags": ["autonomy", "decision-making", "AI", "unstructured"]
+          }
+        ]
+      },
+      {
+        "id": "education",
+        "category": "Education & Research",
+        "icon": "🎓",
+        "achievements": [
+          {
+            "id": "edu_001",
+            "title": "Educational Coding Robots",
+            "year": 2013,
+            "description": "Robots like Lego Mindstorms and Dash introduced children to programming and engineering concepts.",
+            "impact": "Medium",
+            "tags": ["education", "coding", "STEM", "children"]
+          },
+          {
+            "id": "edu_002",
+            "title": "University Robotics Labs",
+            "year": 1970,
+            "description": "Academic institutions established dedicated robotics research labs accelerating global innovation.",
+            "impact": "High",
+            "tags": ["research", "university", "innovation", "academia"]
+          },
+          {
+            "id": "edu_003",
+            "title": "Robot Competitions & Hackathons",
+            "year": 1992,
+            "description": "Global competitions like FIRST Robotics and RoboCup inspired generations of young engineers.",
+            "impact": "Medium",
+            "tags": ["competition", "FIRST", "RoboCup", "youth"]
+          },
+          {
+            "id": "edu_004",
+            "title": "Open-Source Robotics Platforms",
+            "year": 2007,
+            "description": "ROS (Robot Operating System) democratized robotics development with a free, community-driven framework.",
+            "impact": "High",
+            "tags": ["ROS", "open-source", "framework", "community"]
+          }
+        ]
+      },
+      {
+        "id": "construction",
+        "category": "Construction & Infrastructure",
+        "icon": "🏗️",
+        "achievements": [
+          {
+            "id": "con_001",
+            "title": "Robotic Bricklaying",
+            "year": 2015,
+            "description": "Machines like SAM100 automated bricklaying, dramatically increasing construction speed and consistency.",
+            "impact": "Medium",
+            "tags": ["bricklaying", "construction", "automation", "SAM"]
+          },
+          {
+            "id": "con_002",
+            "title": "3D Printing Robots for Buildings",
+            "year": 2018,
+            "description": "Large-scale robotic 3D printers began constructing entire house structures from concrete and composite materials.",
+            "impact": "High",
+            "tags": [
+              "3D-printing",
+              "housing",
+              "concrete",
+              "additive-manufacturing"
+            ]
+          },
+          {
+            "id": "con_003",
+            "title": "Autonomous Demolition Robots",
+            "year": 2019,
+            "description": "Remote-controlled demolition robots safely dismantled structures in hazardous or confined environments.",
+            "impact": "Medium",
+            "tags": ["demolition", "hazardous", "remote-control", "safety"]
+          },
+          {
+            "id": "con_004",
+            "title": "Bridge & Pipeline Inspection Robots",
+            "year": 2010,
+            "description": "Crawling and swimming robots inspected critical infrastructure for cracks, corrosion, and structural faults.",
+            "impact": "High",
+            "tags": ["inspection", "infrastructure", "pipeline", "bridge"]
+          }
+        ]
+      },
+      {
+        "id": "energy",
+        "category": "Energy & Environment",
+        "icon": "⚡",
+        "achievements": [
+          {
+            "id": "enr_001",
+            "title": "Nuclear Plant Inspection Robots",
+            "year": 1990,
+            "description": "Robots were deployed to inspect and maintain nuclear reactors in radioactive environments unsafe for humans.",
+            "impact": "High",
+            "tags": ["nuclear", "inspection", "radiation", "safety"]
+          },
+          {
+            "id": "enr_002",
+            "title": "Wind Turbine Maintenance Robots",
+            "year": 2014,
+            "description": "Climbing and drone-based robots automated blade inspection and repair on offshore wind farms.",
+            "impact": "Medium",
+            "tags": ["wind-energy", "maintenance", "offshore", "drones"]
+          },
+          {
+            "id": "enr_003",
+            "title": "Solar Panel Cleaning Robots",
+            "year": 2016,
+            "description": "Autonomous robots maintained solar farms by cleaning panels to maximize energy output.",
+            "impact": "Medium",
+            "tags": ["solar", "cleaning", "renewable-energy", "autonomous"]
+          },
+          {
+            "id": "enr_004",
+            "title": "Oil & Gas Pipeline Robots",
+            "year": 2000,
+            "description": "Pig robots traversed thousands of miles of pipelines detecting leaks, blockages, and corrosion.",
+            "impact": "High",
+            "tags": ["oil-gas", "pipeline", "leak-detection", "pig-robot"]
+          }
+        ]
+      },
+      {
+        "id": "transportation",
+        "category": "Transportation & Mobility",
+        "icon": "🚗",
+        "achievements": [
+          {
+            "id": "trn_001",
+            "title": "Self-Driving Cars",
+            "year": 2009,
+            "description": "Google's self-driving car project (later Waymo) pioneered autonomous vehicle technology for public roads.",
+            "impact": "High",
+            "tags": ["autonomous-vehicle", "Waymo", "self-driving", "AI"]
+          },
+          {
+            "id": "trn_002",
+            "title": "Autonomous Drones for Air Mobility",
+            "year": 2016,
+            "description": "Passenger drones and air taxis began development, promising urban autonomous aerial transportation.",
+            "impact": "High",
+            "tags": ["drone", "air-taxi", "urban-mobility", "eVTOL"]
+          },
+          {
+            "id": "trn_003",
+            "title": "Robotic Valet Parking",
+            "year": 2017,
+            "description": "Automated parking robots at airports and malls handled vehicle retrieval without human drivers.",
+            "impact": "Low",
+            "tags": ["parking", "valet", "airport", "automation"]
+          },
+          {
+            "id": "trn_004",
+            "title": "Autonomous Ships & Submarines",
+            "year": 2018,
+            "description": "Unmanned vessels began ocean cargo transport and underwater survey missions without crews.",
+            "impact": "High",
+            "tags": ["maritime", "autonomous-ship", "submarine", "cargo"]
+          }
+        ]
+      },
+      {
+        "id": "entertainment",
+        "category": "Entertainment & Arts",
+        "icon": "🎭",
+        "achievements": [
+          {
+            "id": "ent_001",
+            "title": "Animatronic Theme Park Robots",
+            "year": 1963,
+            "description": "Disney's Audio-Animatronics brought lifelike robotic characters to theme parks worldwide.",
+            "impact": "Medium",
+            "tags": ["Disney", "animatronics", "theme-park", "entertainment"]
+          },
+          {
+            "id": "ent_002",
+            "title": "Robotic Camera Systems in Film",
+            "year": 1990,
+            "description": "Motion-controlled robotic cameras enabled impossible shots and repeatable precision in filmmaking.",
+            "impact": "Medium",
+            "tags": ["film", "camera", "motion-control", "cinematography"]
+          },
+          {
+            "id": "ent_003",
+            "title": "Humanoid Performance Robots",
+            "year": 2018,
+            "description": "Robots performed live on stage including music, dance, and theatrical acts alongside human performers.",
+            "impact": "Low",
+            "tags": ["performance", "humanoid", "dance", "theatre"]
+          },
+          {
+            "id": "ent_004",
+            "title": "Robot Sports Competitions",
+            "year": 1997,
+            "description": "RoboCup and BattleBots created entirely new forms of competitive sports featuring autonomous machines.",
+            "impact": "Medium",
+            "tags": ["sports", "competition", "RoboCup", "BattleBots"]
+          }
+        ]
+      },
+      {
+        "id": "mining",
+        "category": "Mining & Hazardous Environments",
+        "icon": "⛏️",
+        "achievements": [
+          {
+            "id": "min_001",
+            "title": "Autonomous Underground Mining Vehicles",
+            "year": 2008,
+            "description": "Self-driving haul trucks and drills operated in underground mines removing humans from dangerous zones.",
+            "impact": "High",
+            "tags": ["mining", "underground", "autonomous", "safety"]
+          },
+          {
+            "id": "min_002",
+            "title": "Drone Surveying in Mining",
+            "year": 2014,
+            "description": "Drones mapped vast open-pit mine sites with centimeter accuracy for volumetric analysis.",
+            "impact": "Medium",
+            "tags": ["drone", "surveying", "open-pit", "mapping"]
+          },
+          {
+            "id": "min_003",
+            "title": "Seafloor Mining Robots",
+            "year": 2019,
+            "description": "Deep-sea robots began exploring and extracting polymetallic nodules from ocean floors.",
+            "impact": "Medium",
+            "tags": ["seafloor", "deep-sea", "extraction", "minerals"]
+          }
+        ]
+      },
+      {
+        "id": "retail",
+        "category": "Retail & Hospitality",
+        "icon": "🛒",
+        "achievements": [
+          {
+            "id": "ret_001",
+            "title": "Inventory Management Robots",
+            "year": 2015,
+            "description": "Robots like Simbe's Tally autonomously scanned store shelves to detect misplaced or low-stock items.",
+            "impact": "Medium",
+            "tags": ["retail", "inventory", "Tally", "automation"]
+          },
+          {
+            "id": "ret_002",
+            "title": "Robotic Restaurant Chefs & Waiters",
+            "year": 2016,
+            "description": "Fully automated restaurants deployed robot chefs and serving arms for food preparation and delivery.",
+            "impact": "Medium",
+            "tags": ["restaurant", "chef", "waiter", "hospitality"]
+          },
+          {
+            "id": "ret_003",
+            "title": "Automated Checkout Systems",
+            "year": 2018,
+            "description": "Amazon Go and similar stores used robotic vision systems to enable cashier-free shopping experiences.",
+            "impact": "High",
+            "tags": ["checkout", "Amazon-Go", "cashier-free", "computer-vision"]
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "total_categories": 14,
+      "total_achievements": 46,
+      "earliest_milestone_year": 1961,
+      "latest_milestone_year": 2020,
+      "high_impact_count": 28,
+      "medium_impact_count": 15,
+      "low_impact_count": 3
+    }
+  }
+}

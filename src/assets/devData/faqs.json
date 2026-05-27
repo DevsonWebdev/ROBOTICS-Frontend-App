@@ -1,0 +1,297 @@
+[
+  {
+    "id": "faq-cat-001",
+    "category": "Getting Started",
+    "headline": "New to Humanoid Robotics?",
+    "description": "If you're exploring humanoid robots for the first time, you're in the right place. These questions cover the basics — what humanoid robots are, what they can do, and how to figure out if they're the right fit for your needs.",
+    "faqs": [
+      {
+        "id": "faq-001-001",
+        "question": "What exactly is a humanoid robot?",
+        "answer": "A humanoid robot is a machine designed to resemble and move like a human being — with a head, torso, two arms, and two legs. Unlike robotic arms or wheeled robots, humanoids can walk upright, use their hands to manipulate objects, and navigate environments designed for people. This makes them uniquely suited to working in spaces that haven't been modified for traditional automation."
+      },
+      {
+        "id": "faq-001-002",
+        "question": "What kinds of tasks can a humanoid robot actually do?",
+        "answer": "Modern humanoid robots can carry and move objects, assemble components, inspect equipment, navigate stairs and uneven terrain, deliver items, assist patients, monitor environments, and hold basic conversations. The range varies by model — some are built for heavy industrial work, others for delicate care environments. What they have in common is the ability to operate in spaces and workflows that were designed for humans."
+      },
+      {
+        "id": "faq-001-003",
+        "question": "How do I know if a humanoid robot is the right solution for my business?",
+        "answer": "Start by asking whether the tasks you want to automate happen in an environment that's already built for people. If redesigning your facility for fixed automation would be expensive or impractical, a humanoid is worth considering. We recommend beginning with an operational assessment before selecting any hardware — our team can help you evaluate fit, expected ROI, and realistic timelines before any commitment is made."
+      },
+      {
+        "id": "faq-001-004",
+        "question": "Do I need to be a robotics expert to operate a RobX humanoid?",
+        "answer": "No. Our robots are designed to be operated by people who aren't engineers. The interface is built around plain language commands and a straightforward dashboard. Most operators are comfortable within 2 to 3 days. For more complex deployments, our team provides hands-on training as part of every Professional and Enterprise plan."
+      }
+    ]
+  },
+  {
+    "id": "faq-cat-002",
+    "category": "Healthcare",
+    "headline": "Humanoid Robots in Healthcare Environments",
+    "description": "Healthcare is one of the most promising — and most sensitive — areas for humanoid robot deployment. These questions address how our robots are used in hospitals, care facilities, and clinical settings, and what safeguards are in place to protect patients.",
+    "faqs": [
+      {
+        "id": "faq-002-001",
+        "question": "What healthcare tasks can a humanoid robot perform?",
+        "answer": "Our Hera healthcare humanoid is designed to assist with patient monitoring, medication delivery, vitals collection, patient transfers, and companionship for elderly or isolated residents. She can flag abnormal readings to nursing staff, maintain conversation with patients, and perform scheduled ward rounds — freeing clinical staff for higher-acuity tasks that require human judgment."
+      },
+      {
+        "id": "faq-002-002",
+        "question": "Is it safe to have a humanoid robot around patients?",
+        "answer": "Yes — our healthcare humanoids are built specifically for clinical environments. They move slowly and predictably, include collision detection that responds in under 2 milliseconds, and use force-limiting joints that yield before applying pressure that could injure a person. Hera has received FDA 510(k) clearance and is ISO 13485 certified. All interactions with patients are designed to be calm, measured, and non-threatening."
+      },
+      {
+        "id": "faq-002-003",
+        "question": "Can a humanoid robot replace nurses or doctors?",
+        "answer": "No — and we're clear about this. Humanoid robots in healthcare are designed to support clinical teams, not replace them. They handle the routine, time-consuming tasks that pull nurses away from direct care. The clinical judgment, emotional intelligence, and complex decision-making that define great healthcare remain firmly in human hands."
+      },
+      {
+        "id": "faq-002-004",
+        "question": "How is patient data handled by healthcare humanoids?",
+        "answer": "All patient data collected by our humanoids is encrypted in transit and at rest. We are fully HIPAA and GDPR compliant. Patient data belongs to the healthcare facility — we do not access, sell, or use it for any purpose without explicit written consent. Full details are available in our Data Privacy Policy."
+      },
+      {
+        "id": "faq-002-005",
+        "question": "How do elderly patients typically respond to humanoid robots?",
+        "answer": "Better than most people expect. In our clinical trials and live deployments, elderly patients — particularly those with limited social contact — have responded warmly to consistent, patient interaction. A 6-month trial at a care facility in Portland showed a 34% improvement in reported feelings of loneliness among residents who interacted regularly with Hera. The key is in the design: slow movement, a calm tone, and the ability to remember individual preferences make a significant difference."
+      }
+    ]
+  },
+  {
+    "id": "faq-cat-003",
+    "category": "Manufacturing & Industry",
+    "headline": "Humanoid Robots on the Factory Floor",
+    "description": "Manufacturing was the original home of industrial robots — but traditional fixed-arm systems require purpose-built environments. Humanoid robots change that equation. Here's what you need to know about deploying humanoids in industrial settings.",
+    "faqs": [
+      {
+        "id": "faq-003-001",
+        "question": "What advantages do humanoid robots have over traditional factory robots?",
+        "answer": "Traditional industrial robots are faster and cheaper for single, repetitive tasks in a purpose-built space. Humanoid robots are better when your environment is complex, mixed-use, or too expensive to redesign. They can move between workstations, use existing tools, collaborate with human workers on the same line, and be redeployed to different tasks without facility changes. For legacy facilities in particular, humanoids offer automation that would otherwise be impossible."
+      },
+      {
+        "id": "faq-003-002",
+        "question": "Will we need to modify our factory to accommodate a humanoid robot?",
+        "answer": "In most cases, no. That's one of the core advantages of the humanoid form factor. Our Atlas series is designed to operate in existing industrial environments — standard-width corridors, manual doors, existing tool layouts, and mixed human-robot workspaces. Our commissioning team will conduct an environmental assessment before deployment to flag any adjustments needed, which are typically minor."
+      },
+      {
+        "id": "faq-003-003",
+        "question": "How much can a humanoid robot carry?",
+        "answer": "This varies by model. Our Atlas-2 handles up to 35kg, while the Atlas-3 can carry up to 40kg. Our field-grade Orion unit handles up to 50kg in demanding environments. For most manufacturing and logistics tasks, these payloads are more than sufficient. If your use case involves consistently heavier loads, we can discuss whether a humanoid or a specialized system is the better fit."
+      },
+      {
+        "id": "faq-003-004",
+        "question": "Can a humanoid robot work a full shift without stopping?",
+        "answer": "Yes. Our Atlas-2 operates for 8 hours on a single charge, and the Atlas-3 runs for up to 12 hours. Hot-swap battery capability is available on select models, allowing continuous operation across multiple shifts with minimal downtime. We also offer fleet management tools so you can coordinate charging cycles across multiple units without gaps in coverage."
+      }
+    ]
+  },
+  {
+    "id": "faq-cat-004",
+    "category": "Transportation & Logistics",
+    "headline": "Moving Things Smarter with Humanoid Robots",
+    "description": "From warehouse floors to last-mile delivery, humanoid robots are finding a growing role in transportation and logistics. These questions cover how they fit into modern supply chains and what they can realistically handle.",
+    "faqs": [
+      {
+        "id": "faq-004-001",
+        "question": "How are humanoid robots used in logistics and warehousing?",
+        "answer": "Humanoid robots in logistics handle goods movement between locations, picking and placing items from shelving systems, loading and unloading vehicles, and conducting inventory checks. Unlike fixed conveyor or robotic arm systems, humanoids can work across an entire facility — navigating corridors, using lifts, and adapting to changing floor layouts without reprogramming."
+      },
+      {
+        "id": "faq-004-002",
+        "question": "Can humanoid robots work alongside human pickers and packers?",
+        "answer": "Yes — and this is one of their strongest use cases. Our Atlas series is certified for shared human-robot workspaces. The robots are designed to be predictable in motion, aware of nearby people, and capable of yielding right-of-way in tight spaces. In practice, they integrate into existing human workflows rather than replacing them entirely, which makes adoption smoother and the economics more flexible."
+      },
+      {
+        "id": "faq-004-003",
+        "question": "Can a humanoid robot drive or operate a forklift?",
+        "answer": "Not currently as a standard capability, though operating wheeled vehicles is an active area of development. Today, our humanoids are most effective as foot-mobile logistics workers — navigating on foot, using their hands to move and sort goods. For vehicle operation in logistics environments, we typically recommend pairing humanoid systems with dedicated autonomous vehicle platforms."
+      },
+      {
+        "id": "faq-004-004",
+        "question": "How do humanoid robots navigate large, busy warehouse environments?",
+        "answer": "Our humanoids use a combination of LiDAR, stereo cameras, and real-time 3D mapping to navigate dynamically. They can plan routes, avoid moving obstacles including other people and equipment, and reroute in real time when pathways are blocked. In multi-unit deployments, our Project Chorus coordination framework allows robots to share positional data and avoid conflicts with each other."
+      }
+    ]
+  },
+  {
+    "id": "faq-cat-005",
+    "category": "Agriculture",
+    "headline": "Humanoid Robots in Farming and Food Production",
+    "description": "Agriculture faces some of the most persistent labor challenges of any industry. Humanoid robots are increasingly being deployed to handle physically demanding, time-sensitive farm work — from planting to harvest. Here's what they can and can't do today.",
+    "faqs": [
+      {
+        "id": "faq-005-001",
+        "question": "What agricultural tasks can humanoid robots perform?",
+        "answer": "Humanoid robots in agriculture are currently being used for crop inspection and monitoring, targeted irrigation, selective harvesting of delicate produce, disease detection, soil sampling, and greenhouse management. Their ability to walk between rows, bend, reach, and use hand-like grippers makes them well suited to tasks that wheeled or fixed agricultural robots struggle with."
+      },
+      {
+        "id": "faq-005-002",
+        "question": "Can humanoid robots work outdoors in variable weather conditions?",
+        "answer": "Our field-grade Orion humanoid is rated IP67 and operates in temperatures from -30°C to 55°C, making it suitable for most outdoor agricultural environments. Our Atlas series has more limited environmental tolerance and is better suited to covered agricultural settings like greenhouses, packing facilities, and climate-controlled storage. We always recommend an environmental assessment before deployment."
+      },
+      {
+        "id": "faq-005-003",
+        "question": "Are humanoid robots economically viable for smaller farms?",
+        "answer": "At current price points, humanoid robots are most economically viable for medium to large-scale operations or farming cooperatives that can share units across multiple sites. Through our partnership with the UN Development Programme and AgroTech Global, we are working on subsidized deployment models for smallholder farmers in developing regions. Our longer-term goal is to bring entry-level agricultural humanoids below $75,000 by 2028."
+      },
+      {
+        "id": "faq-005-004",
+        "question": "How do humanoid robots identify and harvest produce without damaging it?",
+        "answer": "Our agricultural humanoids use a combination of computer vision, depth sensors, and soft-touch grippers with real-time pressure feedback to identify ripe produce and handle it without bruising or damage. The AI system is trained on thousands of examples per crop type and continuously improves through field data. Harvest accuracy varies by crop — we publish performance benchmarks for each supported produce category."
+      }
+    ]
+  },
+  {
+    "id": "faq-cat-006",
+    "category": "Education & Research",
+    "headline": "Humanoid Robots in Academic and Learning Environments",
+    "description": "From university research labs to school robotics programs, humanoid robots are becoming powerful tools for education and discovery. These questions cover how our Sage platform and broader RobX systems support learning and innovation.",
+    "faqs": [
+      {
+        "id": "faq-006-001",
+        "question": "What makes the Sage humanoid suitable for educational and research use?",
+        "answer": "Sage was designed from the ground up for academic environments. It is open-architecture — meaning researchers can modify hardware and software without restriction. It ships with full ROS2 compatibility, a simulation environment (RobSim), and a modular sensor bay that accepts custom rigs. At $95,000, it is also our most affordable humanoid platform. Over 60 universities have already placed orders since launch."
+      },
+      {
+        "id": "faq-006-002",
+        "question": "Can students with no prior robotics experience use Sage?",
+        "answer": "Yes. Sage includes a beginner-friendly interface and a structured curriculum library that takes students from basic motion programming through to advanced AI integration. The accompanying RobSim simulator allows students to write, test, and iterate on code in a virtual environment before deploying to the physical robot — which significantly reduces the learning curve and the risk of hardware damage."
+      },
+      {
+        "id": "faq-006-003",
+        "question": "Is there a community or developer network around RobX humanoids?",
+        "answer": "Yes — and it's one of the things we're most proud of. The RobX developer community has published over 200 open-source modules for Sage since its launch, covering applications from sign language interpretation to autonomous cooking assistance. We host an annual developer conference, maintain active forums, and contribute to the open Robotics Operating System (ROS2) ecosystem as a foundation member."
+      },
+      {
+        "id": "faq-006-004",
+        "question": "Can research institutions publish findings based on work done with RobX hardware?",
+        "answer": "Absolutely — and we encourage it. We have no restrictions on publishing research conducted using RobX platforms. We ask only that publications note the hardware used. Several peer-reviewed papers have already been published using data collected from Sage and Atlas-series deployments, and we maintain a research publications database on our website."
+      }
+    ]
+  },
+  {
+    "id": "faq-cat-007",
+    "category": "Safety & Compliance",
+    "headline": "Keeping People Safe Around Humanoid Robots",
+    "description": "Safety is the foundation everything else is built on. These questions address how our humanoids are designed to protect the people who work alongside them, and what certifications and standards they meet.",
+    "faqs": [
+      {
+        "id": "faq-007-001",
+        "question": "What safety certifications do RobX humanoids hold?",
+        "answer": "Certifications vary by model. Our industrial humanoids (Atlas-2, Atlas-3) are CE certified and ISO 10218-1:2023 compliant — the international standard for industrial robot safety. Hera holds FDA 510(k) clearance and ISO 13485 certification for medical devices. Orion carries ATEX Zone 1 certification for use in potentially explosive environments. All models include hardware emergency stop functionality and meet OSHA collaborative robot guidelines."
+      },
+      {
+        "id": "faq-007-002",
+        "question": "What happens if a humanoid robot malfunctions during operation?",
+        "answer": "Every RobX humanoid includes multiple redundant safety systems. If the primary control system detects an anomaly, the robot enters a controlled safe-stop state — it does not fall or move unpredictably. A hardware emergency stop button is available on all units and can also be triggered remotely via the operator dashboard. Our remote diagnostics system alerts our support team in real time, and for Enterprise customers, response begins within 2 hours."
+      },
+      {
+        "id": "faq-007-003",
+        "question": "Can a humanoid robot injure a person it bumps into?",
+        "answer": "Our robots are designed specifically to prevent this. Force-limiting joints reduce torque automatically when unexpected resistance is detected — meaning the robot yields before it can apply harmful force. Collision detection responds in under 2 milliseconds. The robots also use socially aware motion planning, maintaining safe distances from nearby people and slowing when operating in close proximity. In over 1,000 active deployments, we have had zero reported patient or worker injuries attributable to robot-human contact."
+      },
+      {
+        "id": "faq-007-004",
+        "question": "How do you ensure robots behave predictably in shared spaces?",
+        "answer": "Predictability is a core design principle across our entire humanoid line. Our robots announce their presence with subtle audio cues before moving through shared spaces, follow consistent motion patterns rather than sudden changes in direction, and always yield to human right-of-way. Operators can also define exclusion zones — areas where the robot will not enter — directly from the management dashboard."
+      }
+    ]
+  },
+  {
+    "id": "faq-cat-008",
+    "category": "Pricing & Deployment",
+    "headline": "Understanding the Cost of Deploying a Humanoid Robot",
+    "description": "The purchase price is only part of the picture. These questions walk through the full economics of humanoid robot deployment — from upfront costs and service plans to expected returns and how long it takes to get up and running.",
+    "faqs": [
+      {
+        "id": "faq-008-001",
+        "question": "How much does a RobX humanoid robot cost?",
+        "answer": "Our humanoid pricing ranges from $95,000 for the Sage research platform to $580,000 for the Orion field exploration unit. Our most popular general-purpose model, the Atlas-3, starts at $420,000 in base configuration. Healthcare deployments using Hera start at $320,000. All prices are for base hardware — software licensing, custom workflow configuration, and deployment support are quoted separately based on your requirements."
+      },
+      {
+        "id": "faq-008-002",
+        "question": "What is the total cost of ownership beyond the purchase price?",
+        "answer": "Total cost of ownership includes the hardware purchase, software licensing (RobMind AI platform), commissioning and training, ongoing maintenance, and periodic hardware replacement. We publish detailed TCO models for each product category on request. For most industrial deployments, customers reach positive ROI within 18 to 36 months, driven by reductions in labor cost, workplace injuries, and operational downtime."
+      },
+      {
+        "id": "faq-008-003",
+        "question": "What support plans are available?",
+        "answer": "We offer three tiers. Standard includes a 12-month warranty, remote diagnostics, and 48-hour support response. Professional adds on-site commissioning, custom task programming, a dedicated account manager, and 8-hour response time. Enterprise includes everything in Professional plus 24/7 support, a 36-month warranty with advance hardware replacement, fleet management tools, and priority access to new features. All plans include access to our online training library and documentation."
+      },
+      {
+        "id": "faq-008-004",
+        "question": "How long does it take from purchase to a robot being operational?",
+        "answer": "For Standard deployments, most customers are operational within 2 to 4 weeks of delivery. This covers hardware setup, network integration, and initial task configuration. Enterprise deployments with custom AI workflows typically require 6 to 10 weeks. Our on-site engineering team handles the commissioning process — you don't need in-house robotics expertise to get started."
+      },
+      {
+        "id": "faq-008-005",
+        "question": "Do you offer leasing or financing options?",
+        "answer": "Yes. We offer flexible financing arrangements for qualified organizations, including lease-to-own structures and multi-year payment plans. We also offer pilot deployment agreements that allow organizations to run a single unit in a live environment for 90 days before committing to a full deployment. Contact our sales team to discuss the options available for your organization type and scale."
+      }
+    ]
+  },
+  {
+    "id": "faq-cat-009",
+    "category": "AI & Technology",
+    "headline": "The Intelligence Behind Our Humanoid Robots",
+    "description": "What makes a humanoid robot smart? These questions dig into the AI systems, software platforms, and technology that power RobX humanoids — and what that means for how they perform in the real world.",
+    "faqs": [
+      {
+        "id": "faq-009-001",
+        "question": "What AI system powers RobX humanoid robots?",
+        "answer": "All RobX humanoids run on RobMind — our proprietary AI platform, currently at version 3.0. RobMind handles perception, decision-making, task planning, and continuous learning in a unified architecture. It processes input from vision, audio, touch, and proprioceptive sensors simultaneously, and is designed to handle ambiguous, real-world situations rather than only pre-defined scenarios."
+      },
+      {
+        "id": "faq-009-002",
+        "question": "Can the robots learn new tasks on their own over time?",
+        "answer": "Yes, with guidance. RobMind 3.0 supports learning from demonstration — an operator can show the robot a task by performing it, and the AI extracts and generalizes the pattern for future use. Robots also improve their performance on existing tasks through ongoing field data, with monthly over-the-air model updates applied across all active units. Fully unsupervised self-directed learning is still an area of active research rather than a current capability."
+      },
+      {
+        "id": "faq-009-003",
+        "question": "What happens when the robot encounters a situation it doesn't recognize?",
+        "answer": "It stops, assesses, and flags the situation in plain language via the operator dashboard. We deliberately built RobMind to say 'I'm not sure what to do here' rather than guess in ambiguous situations. In field testing, this calibrated uncertainty system reduced incorrect autonomous actions by 73% compared to the previous version. Operators receive a clear description of what the robot is uncertain about and can provide guidance remotely or in person."
+      },
+      {
+        "id": "faq-009-004",
+        "question": "Do the robots require a constant internet connection to function?",
+        "answer": "No. Core autonomy, navigation, and task execution run locally on the robot's onboard compute hardware. An internet connection is used for over-the-air updates, remote monitoring, fleet management, and cloud telemetry — but the robot continues to operate normally if connectivity is interrupted. This is particularly important for deployments in environments with unreliable network infrastructure."
+      },
+      {
+        "id": "faq-009-005",
+        "question": "How many languages can RobX humanoids communicate in?",
+        "answer": "RobMind 3.0 currently supports 18 languages for spoken and text-based interaction, including English, Mandarin, Spanish, French, Arabic, Hindi, Portuguese, German, Japanese, and Korean. Language support is expanded through regular over-the-air updates. For specialized deployments requiring local dialects or domain-specific vocabulary, custom language model training is available as part of our Enterprise plan."
+      }
+    ]
+  },
+  {
+    "id": "faq-cat-010",
+    "category": "Ethics & Society",
+    "headline": "Humanoid Robots and Their Impact on People and Communities",
+    "description": "As humanoid robots become more capable and more common, the questions about their societal impact become more important. We think about these questions seriously — and we try to answer them honestly.",
+    "faqs": [
+      {
+        "id": "faq-010-001",
+        "question": "Will humanoid robots take jobs away from people?",
+        "answer": "This is the most important question in our industry and it deserves a direct answer rather than a deflection. Yes — humanoid robots will automate some roles, particularly in physically demanding, repetitive, or hazardous work. History shows that automation also creates new categories of employment, but the transition is not painless and the burden is not evenly distributed. We are committed to working with deployment partners to support workforce transition, and we actively advocate for policy frameworks that ensure productivity gains from automation are shared broadly."
+      },
+      {
+        "id": "faq-010-002",
+        "question": "What is RobX's position on responsible deployment?",
+        "answer": "We prioritize deployments where the primary benefit is safety — removing people from genuinely dangerous work — and healthcare, where robots address critical staffing shortages rather than simply reducing labor costs. We require customers to complete an operational and workforce impact assessment before large-scale deployment. We also have an internal ethics review process for deployments in sensitive sectors including defense, healthcare, and public infrastructure."
+      },
+      {
+        "id": "faq-010-003",
+        "question": "Can humanoid robots be used for surveillance or military purposes?",
+        "answer": "We have a published acceptable use policy that prohibits the use of RobX humanoids for covert surveillance of individuals, weapons systems integration, and autonomous use of force in any context. We conduct end-use reviews for all defense and government procurement and reserve the right to terminate contracts if our acceptable use terms are violated. This policy is publicly available on our website."
+      },
+      {
+        "id": "faq-010-004",
+        "question": "How is RobX working to make humanoid robotics accessible globally, not just to wealthy organizations?",
+        "answer": "We are pursuing this through several channels. Our Sage platform brings capable humanoid technology to universities and research institutions at a fraction of the cost of our industrial systems. The RobX Edu programme is building robotics learning kits and curriculum for schools in underserved communities across 15 countries. Our partnership with the UNDP is funding subsidized deployments in healthcare and agriculture in developing regions. And we have committed publicly to bringing a capable general-purpose humanoid below $75,000 by 2028."
+      }
+    ]
+  }
+]

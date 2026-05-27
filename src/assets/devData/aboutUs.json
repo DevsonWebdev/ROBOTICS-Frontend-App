@@ -1,0 +1,228 @@
+{
+  "aboutUs": {
+    "company": {
+      "name": "RobX",
+      "founded": 2009,
+      "offices": [
+        {
+          "id": "office_001",
+          "city": "Washington, D.C.",
+          "country": "United States of America",
+          "region": "North America",
+          "latitude": 38.9072,
+          "longitude": -77.0369,
+          "timezone": "EST (UTC-5)",
+          "address": "1600 Pennsylvania Avenue, Washington, D.C., USA",
+          "employees": 120,
+          "established": 2015
+        },
+        {
+          "id": "office_002",
+          "city": "Cairo",
+          "country": "Egypt",
+          "region": "Africa",
+          "latitude": 30.0444,
+          "longitude": 31.2357,
+          "timezone": "EET (UTC+2)",
+          "address": "Cairo, Egypt",
+          "employees": 85,
+          "established": 2018
+        },
+        {
+          "id": "office_003",
+          "city": "Tokyo",
+          "country": "Japan",
+          "region": "Asia",
+          "latitude": 35.6762,
+          "longitude": 139.6503,
+          "timezone": "JST (UTC+9)",
+          "address": "Chiyoda, Tokyo, Japan",
+          "employees": 95,
+          "established": 2016
+        }
+      ],
+      "employees": 340,
+      "email": "robx@gmail.com",
+      "phone": "+1 (415) 882-4400",
+      "social_media": {
+        "twitter": "@RobXTech",
+        "linkedin": "linkedin.com/company/robx",
+        "youtube": "youtube.com/@RobXTech",
+        "instagram": "@robx.official"
+      }
+    },
+
+    "introduction": {
+      "headline": "We Are RobX — and We Build Humanoid Robots",
+      "body": "When we started RobX in 2009, most people thought humanoid robots were science fiction. We thought they were inevitable. The world is built for humans — the doors, the staircases, the tools, the workspaces — so it made sense to us that the robots sharing that world should be built like humans too. Sixteen years later, our humanoid systems are working in hospitals, factories, solar farms, disaster zones, and research labs across 38 countries. We didn't get here by accident. We got here by refusing to stop."
+    },
+
+    "vision": {
+      "headline": "Our Vision",
+      "statement": "A future where humanoid robots stand beside every person who faces work that is dangerous, physically exhausting, or simply beneath their potential — freeing human beings to live fuller, safer, and more creative lives.",
+      "details": "We believe humanoid robots are the most natural form factor for a machine meant to share the human world. Our vision isn't robots replacing humans — it's robots handling the tasks that wear people down or put them in harm's way, so that people can focus on judgment, creativity, and connection. That's the world we're building toward, one robot at a time.",
+      "humanoid_perspective": "The humanoid form isn't a vanity choice for us. A robot that walks upright, uses its hands, and navigates spaces designed for people can go anywhere a person can go — without redesigning the environment around it. That's a fundamentally different kind of utility, and it's why we've made humanoids the centre of everything we do."
+    },
+
+    "mission": {
+      "headline": "Our Mission",
+      "statement": "To design, build, and deploy humanoid robots that are safe, intelligent, and genuinely useful in the real world — not just in controlled lab environments.",
+      "pillars": [
+        {
+          "id": "pil_001",
+          "title": "Human Form, Human World",
+          "description": "Our robots are humanoid by design, not by trend. A machine that walks, reaches, lifts, and navigates the way a person does can operate anywhere a person can — no infrastructure changes required. That matters enormously when you're deploying in a 40-year-old factory or a rural hospital."
+        },
+        {
+          "id": "pil_002",
+          "title": "Safety Is Non-Negotiable",
+          "description": "Every humanoid we build is designed to share space with people. Force-limiting joints, collision detection measured in milliseconds, predictable motion patterns — these aren't optional features. They're the foundation. A robot that injures someone is a failure, full stop."
+        },
+        {
+          "id": "pil_003",
+          "title": "Intelligence That Adapts",
+          "description": "We don't build robots that only work in environments they've been pre-programmed for. Our RobMind AI platform is built to handle the unexpected — new layouts, new tasks, unfamiliar objects. Real-world deployment demands real-world adaptability."
+        },
+        {
+          "id": "pil_004",
+          "title": "Accessible, Not Just Impressive",
+          "description": "A humanoid robot that only the top 10 companies in the world can afford isn't solving the problem — it's performing for investors. We're working hard to bring the price of capable humanoid systems down to where more industries, more hospitals, and more communities can actually use them."
+        }
+      ]
+    },
+    "dream": {
+      "headline": "What We're Dreaming Of",
+      "body": "We want to look back in 20 years and say that humanoid robots made the world meaningfully safer, fairer, and more productive. Not in a vague, TED-talk kind of way — in a specific, measurable way. We want a humanoid robot in every rural hospital that can't attract enough nurses. We want humanoid systems handling the coal dust, the extreme heat, the radioactive environments that have shortened the lives of workers for generations. We want a student in a town with no robotics program to learn how to build and program a humanoid robot the same way a student at MIT does. That's the dream. We're not there yet. But we can see it from here.",
+      "futureGoals": [
+        {
+          "year": 2026,
+          "goal": "Launch RobX Edu — an affordable humanoid robot kit for schools and universities in underserved communities across 15 countries, with full curriculum support."
+        },
+        {
+          "year": 2026,
+          "goal": "Release Project Kinesis — our next-generation whole-body motion AI that enables fluid, natural humanoid movement without pre-programmed choreography."
+        },
+        {
+          "year": 2027,
+          "goal": "Deploy Hera humanoid care robots in 200 healthcare facilities across regions facing critical nursing shortages."
+        },
+        {
+          "year": 2027,
+          "goal": "Complete Project Skin — a full-body distributed tactile sensing system giving humanoids the ability to feel pressure and texture across their entire surface."
+        },
+        {
+          "year": 2028,
+          "goal": "Bring the entry price of a capable RobX humanoid below $75,000, making the technology accessible to mid-sized businesses and public institutions."
+        },
+        {
+          "year": 2030,
+          "goal": "Have RobX humanoid systems actively operating in over 80 countries, with more than half of deployments in healthcare, education, and public infrastructure."
+        }
+      ]
+    },
+
+    "history": {
+      "headline": "How We Got Here",
+      "summary": "RobX's path to humanoid robotics wasn't a straight line. It was a series of hard lessons, unexpected breakthroughs, and moments of genuine doubt — all of which shaped the machines we build today.",
+      "milestones": [
+        {
+          "id": "his_001",
+          "year": 2009,
+          "title": "A Garage, Two Founders, and One Idea",
+          "description": "Marcus Ellison and Dr. Priya Nair left their jobs at Boston Dynamics and Stanford respectively to start RobX in a rented garage in Palo Alto. Their shared conviction: the future of robotics was humanoid, and nobody was moving fast enough. They started with $40,000 in savings, one working robotic arm prototype, and absolutely no customers. They nearly ran out of money twice in the first 12 months."
+        },
+        {
+          "id": "his_002",
+          "year": 2011,
+          "title": "Our First Real Customer",
+          "description": "After two years of cold calls, trade show demos, and a lot of rejection, RobX landed its first enterprise contract — a $1.2 million deal with an automotive parts manufacturer in Detroit. It wasn't a humanoid system; it was an industrial arm. But it kept the lights on and taught us how real factory environments worked. That hands-on knowledge would prove invaluable when we eventually built our humanoid line."
+        },
+        {
+          "id": "his_003",
+          "year": 2013,
+          "title": "Series A and the Humanoid Decision",
+          "description": "Vertex Capital led a $12 million Series A round. During the funding conversations, Marcus and Priya made a decision they'd been debating for two years: to commit the company's long-term R&D roadmap to humanoid robots. Not cobots, not fixed-arm systems — humanoids. It was considered a risky call. Several investors passed because of it. Vertex didn't."
+        },
+        {
+          "id": "his_004",
+          "year": 2015,
+          "title": "The RX-200 Cobot — Funding the Dream",
+          "description": "To finance humanoid R&D, RobX launched the RX-200, a collaborative robot arm that became a genuine commercial hit. Over 300 units shipped in 18 months. The revenue stream gave the team the runway to keep the humanoid project alive through the years it would take to make it real. Without the RX-200, there would be no Atlas."
+        },
+        {
+          "id": "his_005",
+          "year": 2017,
+          "title": "The Healthcare Awakening",
+          "description": "A partnership with MedCore Systems to develop surgical robotic assistants changed how RobX thought about humanoid robots. Working closely with surgeons and nurses, the team realized that the most compelling case for humanoid systems wasn't factory automation — it was healthcare. The human form factor made all the difference in clinical environments. It set the direction for Hera, years before she existed."
+        },
+        {
+          "id": "his_006",
+          "year": 2019,
+          "title": "Atlas-1: Our First Humanoid",
+          "description": "After six years of R&D, RobX launched Atlas-1 — its first full humanoid robot. It wasn't graceful. It moved like someone who'd just learned to walk. But it could climb a ladder, carry 20kg, and navigate an uneven floor without falling over. Sixty units were shipped to industrial partners for field trials. The feedback was brutal, specific, and exactly what the team needed. They went back to work immediately."
+        },
+        {
+          "id": "his_007",
+          "year": 2021,
+          "title": "Atlas-2 and the Pandemic Pivot",
+          "description": "Atlas-2 launched with a rebuilt locomotion system and the first version of RobMind AI — and into a world transformed by COVID-19. Demand for autonomous systems in hospitals, warehouses, and food processing surged. In parallel, RobX developed a humanoid disinfection system in 11 weeks that was deployed in over 200 healthcare facilities. The pandemic was devastating, but it proved beyond doubt that humanoid robots had a role to play in crisis response."
+        },
+        {
+          "id": "his_008",
+          "year": 2022,
+          "title": "Hera: Our First Healthcare Humanoid",
+          "description": "After 18 months of clinical trials across 6 hospitals, Hera launched commercially. Designed for patient care environments, she could assist with transfers, deliver medications, monitor vitals, and provide genuine companionship to elderly residents. Nurses cried at the launch event — not from sentimentality, but from exhaustion and relief. Here was something that could actually help."
+        },
+        {
+          "id": "his_009",
+          "year": 2023,
+          "title": "RobMind 3.0 and the Intelligence Leap",
+          "description": "The launch of RobMind 3.0 marked the biggest single leap in RobX's AI capabilities. Humanoids powered by RobMind 3.0 could learn new tasks from human demonstration, adapt to environments they had never seen, and flag problems in plain language rather than crashing or guessing. Annual revenue crossed $200 million. The company that almost ran out of money in 2010 was now one of the most-watched robotics firms in the world."
+        },
+        {
+          "id": "his_010",
+          "year": 2024,
+          "title": "Atlas-3: The Flagship",
+          "description": "Atlas-3 launched as the most capable general-purpose humanoid RobX had ever built. It could jog, assemble small electronics, hold a conversation while working, and switch between tasks mid-operation. During a public demo in Tokyo, an Atlas-3 was handed a flat-pack chair it had never seen and assembled it in 22 minutes with one self-corrected mistake. The video went viral. Orders followed."
+        },
+        {
+          "id": "his_011",
+          "year": 2025,
+          "title": "Orion, Sage, and Where We Stand Today",
+          "description": "2025 saw two more humanoid launches: Orion, built for extreme and hazardous environments, and Sage, an open-architecture research humanoid designed for universities and developers. With 6 humanoid models, 1,053 units deployed across 22 countries, and four major R&D projects underway, RobX is the most productive it has ever been. And we still feel like we're just getting started."
+        }
+      ]
+    },
+
+    "values": {
+      "headline": "What We Stand For",
+      "items": [
+        {
+          "id": "val_001",
+          "title": "Humanoids First",
+          "description": "We made a deliberate bet on the humanoid form factor and we stand by it. We're not a generalist robotics company that happens to make humanoids. Humanoid systems are our focus, our expertise, and our passion. That specialization is what makes us better at it."
+        },
+        {
+          "id": "val_002",
+          "title": "Safety Before Performance",
+          "description": "A faster robot that injures someone is worse than a slower robot that doesn't. We always optimize for safety first. Our engineers know this isn't a constraint — it's a design principle that makes our machines more trustworthy and ultimately more useful."
+        },
+        {
+          "id": "val_003",
+          "title": "Honesty About Limitations",
+          "description": "Humanoid robots are remarkable, but they are not magic. We tell customers exactly what our machines can and cannot do. Overpromising might win a contract; it won't keep one. We'd rather lose a sale than set someone up for disappointment."
+        },
+        {
+          "id": "val_004",
+          "title": "Grit",
+          "description": "Building humanoid robots is genuinely hard. Hardware fails. AI behaves unexpectedly. Timelines slip. We've been through all of it and we keep going — because the problems we're solving are real and the people we're solving them for deserve our best effort."
+        },
+        {
+          "id": "val_005",
+          "title": "Equity in Access",
+          "description": "The benefits of humanoid robotics should not be reserved for wealthy corporations and well-funded governments. We are actively working to reduce costs, build accessible platforms like Sage, and partner with development organizations to ensure this technology reaches the people who need it most."
+        }
+      ]
+    }
+  }
+}

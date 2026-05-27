@@ -1,0 +1,146 @@
+{
+  "officeRobots": [
+    {
+      "id": "office-001",
+      "imgSrc": "/robots/flying-office-robot-pink.webp",
+      "name": "Nova Assistant X1",
+      "category": "Office Robot",
+      "description": "Nova Assistant X1 is an intelligent office assistant robot designed to welcome visitors, provide directions, answer customer questions, and manage appointments in modern workplaces.",
+      "advantages": [
+        "Improves customer service experience",
+        "Reduces receptionist workload",
+        "Supports multilingual communication",
+        "Operates continuously with minimal supervision",
+        "Enhances office automation"
+      ]
+    },
+    {
+      "id": "office-006",
+      "imgSrc": "/robots/flying-office-robot-blue.webp",
+      "name": "OfficeMate Elite",
+      "category": "Office Robot",
+      "description": "OfficeMate Elite assists employees with scheduling meetings, organizing files, and guiding visitors through office facilities.",
+      "advantages": [
+        "Improves workplace organization",
+        "Automates repetitive office tasks",
+        "Enhances visitor support",
+        "Saves employee time",
+        "Supports smart office management"
+      ]
+    },
+    {
+      "id": "office-007",
+      "imgSrc": "/robots/flying-office-robot-white.webp",
+      "name": "ReceptionBot Prime",
+      "category": "Office Robot",
+      "description": "ReceptionBot Prime is a smart reception robot designed to greet guests, answer inquiries, and provide navigation assistance in office buildings.",
+      "advantages": [
+        "Improves customer interaction",
+        "Provides 24/7 reception services",
+        "Reduces workload on staff",
+        "Supports multilingual communication",
+        "Enhances company image"
+      ]
+    },
+    {
+      "id": "office-008",
+      "imgSrc": "/robots/library-robot-white.webp",
+      "name": "TaskFlow Assistant",
+      "category": "Office Robot",
+      "description": "TaskFlow Assistant helps offices automate daily workflows such as document management, reminders, and internal communication.",
+      "advantages": [
+        "Improves workflow efficiency",
+        "Reduces manual paperwork",
+        "Enhances communication",
+        "Saves operational costs",
+        "Supports digital transformation"
+      ]
+    },
+    {
+      "id": "office-009",
+      "imgSrc": "/robots/vision-desk.webp",
+      "name": "VisionDesk AI",
+      "category": "Office Robot",
+      "description": "VisionDesk AI is an advanced office support robot equipped with AI-powered facial recognition, scheduling systems, and smart collaboration tools.",
+      "advantages": [
+        "Enhances office security",
+        "Supports intelligent scheduling",
+        "Improves collaboration",
+        "Provides smart office assistance",
+        "Increases productivity"
+      ]
+    }
+  ],
+  "industryRobots": [
+    {
+      "id": "industrial-001",
+      "imgSrc": "/robots/engineer-robotic-arms.webp",
+      "name": "TitanArm ZX",
+      "category": "Industry",
+      "description": "TitanArm ZX is a heavy-duty industrial robot used for lifting, assembling, and handling materials in manufacturing industries.",
+      "advantages": [
+        "Handles heavy loads safely",
+        "Improves factory productivity",
+        "Operates continuously for long hours",
+        "Reduces workplace accidents",
+        "Increases manufacturing speed"
+      ]
+    },
+    {
+      "id": "vacuum-001",
+      "imgSrc": "/robots/vacuum-cleaner-robot-neon.webp",
+      "name": "CleanBot Ultra",
+      "category": "Vacuum Cleaner Robot",
+      "description": "CleanBot Ultra is a smart robotic vacuum cleaner designed to automatically clean floors using intelligent navigation systems.",
+      "advantages": [
+        "Saves cleaning time",
+        "Provides automatic floor cleaning",
+        "Removes dust and pet hair efficiently",
+        "Operates with minimal supervision",
+        "Improves home cleanliness"
+      ]
+    },
+    {
+      "id": "spray-001",
+      "imgSrc": "/robots/spraying-farm-robot.webp",
+      "name": "AgroSpray X4",
+      "category": "agriculture",
+      "description": "AgroSpray X4 is an agricultural spraying robot used for crop spraying, fertilizer application, and farm management.",
+      "advantages": [
+        "Improves spraying accuracy",
+        "Reduces chemical wastage",
+        "Covers large farming areas quickly",
+        "Protects farmers from chemical exposure",
+        "Enhances agricultural productivity"
+      ]
+    },
+    {
+      "id": "farming-001",
+      "imgSrc": "/robots/industrial-robot-orange.webp",
+      "name": "AgriBot Harvest Pro",
+      "category": "agriculture",
+      "description": "AgriBot Harvest Pro automates farming operations such as planting, crop monitoring, and harvesting using AI-powered systems.",
+      "advantages": [
+        "Improves farming productivity",
+        "Reduces labor costs",
+        "Supports precision agriculture",
+        "Monitors crops effectively",
+        "Increases harvesting efficiency"
+      ]
+    },
+    {
+      "id": "welding-001",
+      "imgSrc": "/robots/industrial-robot.webp",
+      "name": "WeldMaster Z9",
+      "category": "industry",
+      "description": "WeldMaster Z9 is an industrial welding robot designed for high-precision welding in manufacturing and engineering industries.",
+      "advantages": [
+        "Provides strong and accurate welds",
+        "Improves manufacturing quality",
+        "Reduces industrial accidents",
+        "Supports 24/7 operations",
+        "Increases production efficiency"
+      ]
+    }
+  ]
+}
